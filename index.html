@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GLADIATOR — Самбо и боевое самбо в Магнитогорске | KOTLYAROVTEAM</title>
+  <meta name="description" content="Клуб смешанных единоборств «GLADIATOR» в Магнитогорске. Самбо, боевое самбо, грэпплинг, рукопашный бой и панкратион для детей от 4 лет и взрослых. Тренер — МС России Александр Котляров.">
+  <meta name="theme-color" content="#060608">
+  <link rel="icon" type="image/jpeg" href="assets/img/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Клуб GLADIATOR — на главную">
+        <span class="brand-mark">
+          <img src="assets/img/logo.jpg" alt="Эмблема клуба GLADIATOR" width="40" height="40">
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">GLADIATOR</span>
+          <span class="brand-sub">KOTLYAROVTEAM · Магнитогорск</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#directions">Направления</a>
+        <a href="#quiz">Подбор группы</a>
+        <a href="#schedule">Расписание</a>
+        <a href="#pricing">Стоимость</a>
+        <a href="#coach">Тренер</a>
+        <a href="#contacts">Залы</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+79634769999" class="header-phone">+7 (963) 476-99-99</a>
+        <button type="button" class="btn btn-primary btn-sm" data-open-booking="Запись на первую тренировку">Записаться</button>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" data-close-drawer></div>
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <span class="mono-label">Навигация</span>
+        <button type="button" class="icon-close" data-close-drawer aria-label="Закрыть меню">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-nav">
+        <a href="#directions" data-close-drawer>Направления</a>
+        <a href="#quiz" data-close-drawer>Подбор группы</a>
+        <a href="#schedule" data-close-drawer>Расписание</a>
+        <a href="#pricing" data-close-drawer>Стоимость и экипировка</a>
+        <a href="#coach" data-close-drawer>Тренерский состав</a>
+        <a href="#results" data-close-drawer>Зал и результаты</a>
+        <a href="#contacts" data-close-drawer>Адреса и контакты</a>
+      </nav>
+      <div class="mobile-drawer-foot">
+        <a href="tel:+79634769999" class="mobile-drawer-phone">+7 (963) 476-99-99</a>
+        <p class="mobile-drawer-addr">ул. Электросети, 8 · ул. Бехтерева, 8/1</p>
+        <div class="mobile-drawer-btns">
+          <button type="button" class="btn btn-primary" data-close-drawer data-open-booking="Запись на первую тренировку">Записаться в группу</button>
+          <a href="https://vk.me/kotlyarovteam" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Написать в ВК</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span class="mono-label">Магнитогорск · Клуб с 2011 года</span>
+          </div>
+
+          <h1 class="hero-title">Самбо и боевое самбо для детей от 4 лет и взрослых</h1>
+
+          <p class="hero-lead">
+            <span class="hero-motto">«Слабый либо уходит, либо становится сильным».</span>
+            Ударная и бросковая техника, болевые приёмы и дисциплина под руководством мастера спорта России Александра Котлярова.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#quiz" class="btn btn-primary btn-lg">
+              <span>Подобрать группу по возрасту</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="https://vk.me/kotlyarovteam" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">Написать в ВК</a>
+          </div>
+
+          <dl class="hero-facts">
+            <div class="fact-item">
+              <dt>с 2011</dt>
+              <dd>работа клуба в Магнитогорске</dd>
+            </div>
+            <div class="fact-item">
+              <dt>от 4 лет</dt>
+              <dd>детские и взрослые группы</dd>
+            </div>
+            <div class="fact-item">
+              <dt>5,0</dt>
+              <dd>рейтинг · 17 отзывов в ВК</dd>
+            </div>
+            <div class="fact-item">
+              <dt>2 зала</dt>
+              <dd>Электросети, 8 и Бехтерева, 8/1</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-frame">
+            <img src="assets/img/urfo-sambo.jpg" alt="Тренер Александр Котляров с призёрами Первенства УрФО по боевому самбо из клуба GLADIATOR" width="1080" height="1440" fetchpriority="high">
+            <div class="hero-frame-scrim" aria-hidden="true"></div>
+            <div class="hero-badge-top">
+              <span class="mono-label">УрФО · Верхняя Пышма</span>
+            </div>
+            <figcaption class="hero-frame-caption">
+              <div class="hero-caption-title">Команда KOTLYAROVTEAM на Первенстве УрФО</div>
+              <div class="hero-caption-meta">Призёры по боевому самбо и рукопашному бою · Декабрь 2026</div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIRECTIONS & TRAINING PROGRAM -->
+    <section class="section" id="directions">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono-label section-kicker">01 · Направления подготовки</span>
+            <h2 class="section-title">Семь дисциплин на одной борцовской и ударной базе</h2>
+          </div>
+          <p class="section-desc">
+            Группы открыты для новичков и действующих спортсменов. Выберите направление, чтобы посмотреть формат подготовки и ближайшие дни занятий.
+          </p>
+        </div>
+
+        <div class="directions-layout">
+          <div class="directions-panel">
+            <div class="direction-list" role="tablist" aria-label="Направления клуба">
+              <!-- Populated and wired via app.js -->
+            </div>
+            <div class="direction-detail" id="directionDetail" role="tabpanel" aria-live="polite">
+              <!-- Active direction details -->
+            </div>
+          </div>
+
+          <aside class="program-panel" aria-label="Что входит в программу тренировок">
+            <div class="program-head">
+              <span class="mono-label">В программе подготовки</span>
+              <h3>Три основы каждого бойца</h3>
+            </div>
+            <ol class="program-pillars">
+              <li class="pillar-item">
+                <span class="pillar-num">01</span>
+                <div>
+                  <h4>Ударная техника</h4>
+                  <p>Постановка ударов руками и ногами, защита, работа на дистанции и комбинации в стойке.</p>
+                </div>
+              </li>
+              <li class="pillar-item">
+                <span class="pillar-num">02</span>
+                <div>
+                  <h4>Бросковая техника</h4>
+                  <p>Правильная страховка при падении, захваты, броски в стойке и переводы соперника в партер.</p>
+                </div>
+              </li>
+              <li class="pillar-item">
+                <span class="pillar-num">03</span>
+                <div>
+                  <h4>Техника болевых приёмов</h4>
+                  <p>Контроль и удержания на ковре, защита от проходов и выходы на болевые приёмы.</p>
+                </div>
+              </li>
+            </ol>
+            <div class="program-note">
+              <span class="mono-label">Формат</span>
+              <p>Групповые и индивидуальные тренировки для самообороны, улучшения формы и подготовки к соревнованиям.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 4-STEP QUIZ -->
+    <section class="section section-alt" id="quiz">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono-label section-kicker">02 · Подбор группы</span>
+            <h2 class="section-title">Подберите подходящую группу за 4 шага</h2>
+          </div>
+          <p class="section-desc">
+            Ответьте на короткие вопросы — покажем вашу возрастную группу, точное расписание, стоимость и сразу подготовим заявку тренеру во ВКонтакте.
+          </p>
+        </div>
+
+        <div class="quiz-shell" id="quizShell">
+          <div class="quiz-topbar">
+            <div class="quiz-progress-meta">
+              <span class="mono-label" id="quizStepLabel">Шаг 1 из 4</span>
+              <span class="quiz-step-hint" id="quizStepHint">Возрастная категория</span>
+            </div>
+            <div class="quiz-progress-track" aria-hidden="true">
+              <div class="quiz-progress-fill" id="quizProgressFill" style="width: 25%"></div>
+            </div>
+          </div>
+
+          <div class="quiz-body" id="quizBody">
+            <!-- Rendered by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SCHEDULE -->
+    <section class="section" id="schedule">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono-label section-kicker">03 · Расписание тренировок</span>
+            <h2 class="section-title">Занятия с понедельника по субботу</h2>
+          </div>
+          <p class="section-desc">
+            Отфильтруйте расписание по возрасту или залу. Нажмите на любую тренировку, чтобы сразу записаться на это время.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Фильтр расписания">
+          <button type="button" class="filter-pill is-active" data-schedule-filter="all">Все группы</button>
+          <button type="button" class="filter-pill" data-schedule-filter="kids-4-7">Дети 4–7 лет</button>
+          <button type="button" class="filter-pill" data-schedule-filter="kids-7-12">Группа 7–12 лет</button>
+          <button type="button" class="filter-pill" data-schedule-filter="wrestling-9-14">День борьбы 9–14</button>
+          <button type="button" class="filter-pill" data-schedule-filter="adult-12">Взрослые и 12+</button>
+          <button type="button" class="filter-pill" data-schedule-filter="hall-elektroseti">ул. Электросети, 8</button>
+          <button type="button" class="filter-pill" data-schedule-filter="hall-bekhtereva">ул. Бехтерева, 8/1</button>
+        </div>
+
+        <div class="schedule-grid" id="scheduleGrid">
+          <!-- Rendered by app.js -->
+        </div>
+
+        <div class="schedule-footnote">
+          <span class="mono-label">Воскресенье — выходной</span>
+          <span>В среду и пятницу проходит «День борьбы» по адресу ул. Бехтерева, 8/1. В остальные дни тренировки идут в основном зале на ул. Электросети, 8.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING & CLUB GEAR -->
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-head section-head-tabs">
+          <div>
+            <span class="mono-label section-kicker">04 · Стоимость</span>
+            <h2 class="section-title">Понятные тарифы без скрытых доплат</h2>
+          </div>
+          <div class="segmented" role="tablist" aria-label="Категория прайса">
+            <button type="button" class="segmented-btn is-active" role="tab" aria-selected="true" data-price-tab="training">Тренировки</button>
+            <button type="button" class="segmented-btn" role="tab" aria-selected="false" data-price-tab="gear">Экипировка клуба</button>
+          </div>
+        </div>
+
+        <div class="pricing-grid" id="pricingGrid">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- COACH -->
+    <section class="section" id="coach">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono-label section-kicker">05 · Тренерский состав</span>
+            <h2 class="section-title">Занятия ведёт действующий мастер спорта с профильным образованием</h2>
+          </div>
+        </div>
+
+        <div class="coach-layout">
+          <figure class="coach-photo-card">
+            <img src="assets/img/coach.jpg" alt="Александр Сергеевич Котляров — руководитель и тренер клуба GLADIATOR" width="1080" height="1520" loading="lazy">
+            <div class="coach-photo-scrim" aria-hidden="true"></div>
+            <figcaption class="coach-photo-caption">
+              <span class="mono-label">Руководитель и тренер</span>
+              <span class="coach-photo-name">Александр Котляров</span>
+            </figcaption>
+          </figure>
+
+          <div class="coach-info">
+            <div class="coach-header">
+              <h3 class="coach-name">Котляров Александр Сергеевич</h3>
+              <p class="coach-role">Основатель команды KOTLYAROVTEAM · Мастер спорта России</p>
+            </div>
+
+            <div class="coach-blocks">
+              <div class="coach-block">
+                <span class="mono-label">Спортивные звания и титулы</span>
+                <ul class="credential-list">
+                  <li>Мастер спорта России по боевому самбо (ФИАС)</li>
+                  <li>Мастер спорта России по рукопашному бою (ФРБ)</li>
+                  <li>КМС по самбо (ФИАС), боевому самбо (ФБСР), дзюдо и джиу-джицу</li>
+                  <li>Чемпион УрФО по грэпплингу и первенства УрФО по кудо</li>
+                  <li>Призёр всероссийских соревнований по кобудо</li>
+                </ul>
+              </div>
+
+              <div class="coach-block">
+                <span class="mono-label">Профильное образование</span>
+                <ul class="credential-list">
+                  <li><strong>2011</strong> — Уральский государственный университет физической культуры (УралГУФК), «Физическая культура и спорт»</li>
+                  <li><strong>2008</strong> — Магнитогорский педагогический колледж (МПК), «Учитель физической культуры и спортивной тренировки»</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="coach-secondary">
+              <div class="coach-secondary-text">
+                <span class="mono-label">Также в расписании клуба</span>
+                <p><strong>Сергей Серафимович</strong> — проводит тренировку для группы 7+ по понедельникам (19:00–20:30, ул. Электросети, 8).</p>
+              </div>
+              <div class="coach-actions">
+                <button type="button" class="btn btn-primary" data-open-booking="Индивидуальная или групповая тренировка у Александра Котлярова">Записаться к тренеру</button>
+                <a href="https://vk.com/gladiator9" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Профиль в ВК</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REAL HALL & COMPETITION RESULTS -->
+    <section class="section section-alt" id="results">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono-label section-kicker">06 · Зал и результаты команды</span>
+            <h2 class="section-title">Живые тренировки и свежие медали на окружных турнирах</h2>
+          </div>
+          <p class="section-desc">
+            Воспитанники клуба регулярно выезжают на городские и окружные первенства. В зале — дисциплина, взаимное уважение и никаких поблажек к буллингу.
+          </p>
+        </div>
+
+        <div class="results-strip">
+          <article class="result-card">
+            <span class="mono-label">11–13 декабря 2026 · Верхняя Пышма</span>
+            <h3>Первенство УрФО по боевому самбо</h3>
+            <p>Аслан Дусмаилов — 3 место, Александр Мисенко — 3 место. Арман Макаев остановился в шаге от пьедестала.</p>
+          </article>
+          <article class="result-card">
+            <span class="mono-label">4–6 декабря 2026 · Челябинск</span>
+            <h3>Первенство и Чемпионат УрФО по рукопашному бою</h3>
+            <p>Аслан Дусмаилов — 2 место и путёвка на Первенство России в Хабаровске.</p>
+          </article>
+          <article class="result-card">
+            <span class="mono-label">6 декабря 2026 · Магнитогорск</span>
+            <h3>Открытое первенство города по спортивной борьбе</h3>
+            <p>Святослав Колесников стал призёром турнира в дисциплине греко-римской борьбы.</p>
+          </article>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-wide" data-lightbox-src="assets/img/hall-group.jpg" data-lightbox-caption="Основной зал на ул. Электросети, 8 — детско-юношеская группа клуба GLADIATOR">
+            <img src="assets/img/hall-group.jpg" alt="Детско-юношеская группа клуба GLADIATOR на ковре в зале на ул. Электросети, 8" width="1280" height="1024" loading="lazy">
+            <figcaption>
+              <span class="mono-label">ул. Электросети, 8</span>
+              <span>Юношеская группа на борцовском ковре</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-lightbox-src="assets/img/urfo-chelyabinsk.jpg" data-lightbox-caption="Первенство и Чемпионат УрФО по рукопашному бою в Челябинске (4–6 декабря 2026): Александр Котляров и серебряный призёр Аслан Дусмаилов">
+            <img src="assets/img/urfo-chelyabinsk.jpg" alt="Александр Котляров и Аслан Дусмаилов на Чемпионате УрФО по рукопашному бою в Челябинске" width="1080" height="1351" loading="lazy">
+            <figcaption>
+              <span class="mono-label">УрФО · Челябинск</span>
+              <span>2 место и отбор на Первенство России</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-lightbox-src="assets/img/hall-kids.jpg" data-lightbox-caption="Группа малышей 4–7 лет на ковре клуба GLADIATOR — игровые тренировки, дисциплина и клубные традиции">
+            <img src="assets/img/hall-kids.jpg" alt="Младшая группа самбо 4–7 лет на ковре под баннером GLADIATOR" width="1080" height="1440" loading="lazy">
+            <figcaption>
+              <span class="mono-label">Группа 4–7 лет</span>
+              <span>Игровая база самбо и ОФП</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card gallery-wide" data-lightbox-src="assets/img/urfo-misenko2.jpg" data-lightbox-caption="Награждение на Первенстве УрФО по боевому самбо в Верхней Пышме (11–13 декабря 2026) — Александр Мисенко на пьедестале">
+            <img src="assets/img/urfo-misenko2.jpg" alt="Пьедестал Первенства УрФО по боевому самбо в Верхней Пышме" width="1280" height="1024" loading="lazy">
+            <figcaption>
+              <span class="mono-label">УрФО · Верхняя Пышма</span>
+              <span>Пьедестал по боевому самбо</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS & QUICK BOOKING -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono-label section-kicker">07 · Залы и контакты</span>
+            <h2 class="section-title">Два зала в Магнитогорске и быстрая связь</h2>
+          </div>
+        </div>
+
+        <div class="contacts-layout">
+          <div class="contacts-col">
+            <div class="hall-cards">
+              <article class="hall-card">
+                <div class="hall-card-top">
+                  <span class="mono-label">Основной зал</span>
+                  <span class="hall-days">Пн, Вт, Чт, Сб</span>
+                </div>
+                <h3>ул. Электросети, 8</h3>
+                <p>Орджоникидзевский район, г. Магнитогорск. Группы 4–7 лет, 7–12 лет, 12+/14+, смешанная субботняя и индивидуальные занятия.</p>
+                <a href="https://yandex.ru/maps/?text=%D0%9C%D0%B0%D0%B3%D0%BD%D0%B8%D1%82%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA,%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D0%B5%D1%82%D0%B8,%208" target="_blank" rel="noopener noreferrer" class="text-link">Открыть на Яндекс Картах →</a>
+              </article>
+
+              <article class="hall-card">
+                <div class="hall-card-top">
+                  <span class="mono-label">День борьбы</span>
+                  <span class="hall-days">Ср, Пт</span>
+                </div>
+                <h3>ул. Бехтерева, 8/1</h3>
+                <p>г. Магнитогорск. Профильные борцовские дни для детей 9–14 лет (16:30–18:00) и спортсменов 14+ (18:00–20:00).</p>
+                <a href="https://yandex.ru/maps/?text=%D0%9C%D0%B0%D0%B3%D0%BD%D0%B8%D1%82%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA,%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%91%D0%B5%D1%85%D1%82%D0%B5%D1%80%D0%B5%D0%B2%D0%B0,%208%2F1" target="_blank" rel="noopener noreferrer" class="text-link">Открыть на Яндекс Картах →</a>
+              </article>
+            </div>
+
+            <div class="direct-contacts">
+              <div class="direct-contact-item">
+                <span class="mono-label">Телефон тренера</span>
+                <a href="tel:+79634769999" class="direct-phone">+7 (963) 476-99-99</a>
+              </div>
+              <div class="direct-contact-item">
+                <span class="mono-label">Режим работы</span>
+                <span class="direct-value">Пн–Сб, с 9:00 · по расписанию</span>
+              </div>
+              <div class="direct-contact-links">
+                <a href="https://vk.com/kotlyarovteam" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Группа ВКонтакте</a>
+                <a href="https://vk.me/kotlyarovteam" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Сообщения клуба</a>
+                <a href="https://instagram.com/gladiatorteam_sambo" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Instagram*</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-form-card">
+            <span class="mono-label">Быстрая запись в ВК</span>
+            <h3>Оставьте заявку на тренировку</h3>
+            <p class="quick-form-sub">Мы соберём аккуратное сообщение с вашими данными и сразу откроем диалог с клубом во ВКонтакте — без долгой переписки.</p>
+
+            <form id="footerBookingForm" class="booking-form" novalidate>
+              <div class="field">
+                <label for="fName">Ваше имя</label>
+                <input id="fName" name="name" type="text" placeholder="Например, Дмитрий" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="fGroup">Возраст или направление</label>
+                <select id="fGroup" name="group">
+                  <option value="Детская группа самбо 4–7 лет (3 700 ₽/мес)">Ребёнок 4–7 лет (самбо, ОФП)</option>
+                  <option value="Детская группа 7–14 лет (4 200 ₽/мес)">Ребёнок 7–14 лет (самбо, рукопашный, грэпплинг)</option>
+                  <option value="Взрослая группа Боевое самбо 12+/14+ (4 200 ₽/мес)">Взрослый / подросток 12+ (боевое самбо, ММА)</option>
+                  <option value="Разовое посещение (600 ₽)">Разовое посещение — познакомиться с залом (600 ₽)</option>
+                  <option value="Индивидуальная тренировка (1 500 ₽/час)">Индивидуальная тренировка 1 на 1 (1 500 ₽/час)</option>
+                  <option value="Силовая тренировка (500 ₽)">Силовая тренировка в тренажёрном зале (500 ₽)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fPhone">Телефон для связи</label>
+                <input id="fPhone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel">
+              </div>
+              <div class="field">
+                <label for="fComment">Удобный день или вопрос (необязательно)</label>
+                <input id="fComment" name="comment" type="text" placeholder="Например: во вторник к 17:30">
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-lg btn-full">Сформировать и открыть чат ВК</button>
+                <button type="button" class="btn btn-ghost btn-full" id="footerCopyOnlyBtn">Просто скопировать текст заявки</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark-sm">
+          <img src="assets/img/logo.jpg" alt="" width="28" height="28">
+        </span>
+        <div>
+          <div class="footer-title">Клуб смешанных единоборств «GLADIATOR»</div>
+          <div class="footer-sub">KOTLYAROVTEAM · г. Магнитогорск · ул. Электросети, 8 / ул. Бехтерева, 8/1</div>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <span>*Instagram принадлежит компании Meta, признанной экстремистской и запрещённой в РФ.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY CTA BAR -->
+  <div class="mobile-sticky-bar" aria-label="Быстрые действия">
+    <a href="tel:+79634769999" class="btn btn-secondary btn-sm">Позвонить</a>
+    <a href="#quiz" class="btn btn-primary btn-sm">Подобрать группу</a>
+  </div>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="mono-label">Заявка в клуб GLADIATOR</span>
+          <h3 id="bookingModalTitle">Запись на тренировку</h3>
+        </div>
+        <button type="button" class="icon-close" data-close-modal aria-label="Закрыть окно">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-context" id="modalContext"></div>
+
+      <form id="modalBookingForm" class="booking-form" novalidate>
+        <div class="field">
+          <label for="mName">Ваше имя</label>
+          <input id="mName" name="name" type="text" placeholder="Как к вам обращаться" required>
+        </div>
+        <div class="field">
+          <label for="mPhone">Телефон</label>
+          <input id="mPhone" name="phone" type="tel" placeholder="+7 (___) ___-__-__">
+        </div>
+        <div class="field">
+          <label for="mNote">Комментарий (возраст, опыт, удобный день)</label>
+          <input id="mNote" name="note" type="text" placeholder="Например, сыну 9 лет, без опыта">
+        </div>
+
+        <div class="message-preview">
+          <span class="mono-label">Текст сообщения для ВК</span>
+          <p id="modalPreviewText"></p>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary btn-lg btn-full">Скопировать и открыть диалог ВК</button>
+          <a href="tel:+79634769999" class="btn btn-secondary btn-full">Позвонить: +7 (963) 476-99-99</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="modal lightbox" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" aria-hidden="true">
+    <div class="modal-backdrop" data-close-lightbox></div>
+    <div class="lightbox-card">
+      <button type="button" class="icon-close lightbox-close" data-close-lightbox aria-label="Закрыть фото">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <img id="lightboxImg" src="" alt="">
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
